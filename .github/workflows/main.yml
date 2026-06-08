@@ -1,0 +1,16 @@
+name: Basic CI/CD Pipeline
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest 
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+      - name: Show current directory
+        run: pwd
+      - name: List files
+        run: ls -la
+      - name: Make directory
+        run: mkdir my_test_directory
+      - name: Echo learning message
+        run: echo "I am learning Github Actions"
